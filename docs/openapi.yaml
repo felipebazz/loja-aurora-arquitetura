@@ -1,0 +1,6 @@
+# Contrato da API de Pedidos. A preencher.
+openapi: 3.0.3
+info:
+  title: Loja Aurora - API de Pedidos
+  version: 0.1.0
+paths: {}
