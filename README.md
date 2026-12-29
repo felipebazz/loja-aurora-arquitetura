@@ -12,7 +12,7 @@
 
 ## Decisões de arquitetura (ADRs)
 
-- [ADR-001: Estilo inicial](adr/ADR-001-estilo-inicial.md)
+- [ADR-001: Monólito modular como estilo inicial](adr/ADR-001-estilo-inicial.md)
 - [ADR-002: a definir](adr/ADR-002-a-definir.md)
 - [ADR-003: a definir](adr/ADR-003-a-definir.md)
 - [ADR-004: a definir](adr/ADR-004-a-definir.md)
